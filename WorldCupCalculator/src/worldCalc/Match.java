@@ -10,6 +10,7 @@ public class Match {
     private Team away;        // 원정 팀
     private int homeGoals;    // 홈 팀 득점
     private int awayGoals;    // 원정 팀 득점
+    
 
     // 카드 (페어플레이 점수 계산용)
     private int homeYellow, homeRed;  // 홈 팀 경고/퇴장
